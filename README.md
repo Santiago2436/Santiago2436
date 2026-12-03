@@ -48,7 +48,7 @@ Ingeniero de Sistemas y Especialista en Análisis de Datos para Marketing Digita
 ### Estadísticas de GitHub
 
 <div align="center">
-  <img src="https://ghstats.dev/api?username=Santiago2436&theme=dark" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Santiago2436&theme=github-dark-blue&hide_border=true" alt="GitHub Stats" />
 </div>
 
 ---
